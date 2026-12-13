@@ -7,7 +7,7 @@
  * Place your custom PHP code in this file.
  */
 
-use Drupal\book\BookInterface
+use Drupal\book\BookInterface;
 use Drupal\node\NodeInterface;
 
 // @phpcs:disable Drupal.NamingConventions.ValidFunctionName.InvalidName
