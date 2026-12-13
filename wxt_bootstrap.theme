@@ -23,7 +23,7 @@
  * @see \Drupal\bootstrap\Registry
  */
 
-use Drupal\book\BookInterface
+use Drupal\book\BookInterface;
 use Drupal\Component\Utility\Html;
 use Drupal\Core\Form\FormStateInterface;
 use Drupal\file\Entity\File;
