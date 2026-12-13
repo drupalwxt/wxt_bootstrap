@@ -23,6 +23,7 @@
  * @see \Drupal\bootstrap\Registry
  */
 
+use Drupal\book\BookInterface
 use Drupal\Component\Utility\Html;
 use Drupal\Core\Form\FormStateInterface;
 use Drupal\file\Entity\File;
@@ -66,7 +67,7 @@ function wxt_bootstrap_theme_suggestions_page_alter(array &$suggestions, array $
   if ($moduleHandler->moduleExists('wxt_ext_book')) {
     $node = \Drupal::routeMatch()->getParameter('node');
 
-    if ($node instanceof NodeInterface) {
+    if ($node instanceof BookInterface) {
       $book_array = $node->getBook();
       if (!empty($book_array) && $book_array['bid'] != 0) {
         /** @var \Drupal\wxt_library\LibraryService $wxt */
